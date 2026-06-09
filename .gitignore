@@ -1,0 +1,49 @@
+# ===== File data lớn (>10MB, không nên push lên GitHub) =====
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+
+# ===== Ngoại lệ: cho phép các file CSV nhỏ (bỏ comment nếu muốn) =====
+# !small_file.csv
+
+# ===== macOS system files =====
+.DS_Store
+.AppleDouble
+.LSOverride
+**/.DS_Store
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+.env
+
+# ===== Jupyter Notebook checkpoints =====
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# ===== IDE =====
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
